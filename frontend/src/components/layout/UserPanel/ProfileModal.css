@@ -1,0 +1,110 @@
+.profile-modal {
+  box-sizing: border-box;
+  padding: 20px;
+  max-width: 480px;
+  width: 100%;
+  background: var(--bg-surface, #fff);
+  color: var(--text-primary, #222);
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(10, 10, 10, 0.06);
+}
+
+.profile-modal h2 {
+  margin: 0 0 12px 0;
+  font-size: 1.25rem;
+}
+
+.profile-modal form {
+  display: grid;
+  gap: 12px;
+}
+
+.profile-modal .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-modal label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.profile-modal input[type="text"],
+.profile-modal textarea,
+.profile-modal input[type="file"] {
+  padding: 8px 10px;
+  border: 1px solid rgba(0,0,0,0.12);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  width: 100%;
+}
+
+.profile-modal textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.profile-modal .avatar-preview {
+  margin-top: 8px;
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid rgba(0,0,0,0.08);
+}
+
+.profile-modal .modal-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 6px;
+}
+
+.profile-modal .modal-actions button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.profile-modal .modal-actions button[type="button"] {
+  background: transparent;
+  color: var(--text-secondary, #444);
+}
+
+.profile-modal .modal-actions button[type="submit"] {
+  background: var(--primary, #0b84ff);
+  color: #fff;
+}
+
+@media (max-width: 480px) {
+  .profile-modal {
+    padding: 12px;
+    max-width: calc(100% - 24px);
+  }
+
+  .profile-modal h2 {
+    font-size: 1.1rem;
+  }
+
+  .profile-modal .avatar-preview {
+    width: 64px;
+    height: 64px;
+  }
+
+  .profile-modal .modal-actions {
+    flex-direction: column-reverse;
+    gap: 10px;
+  }
+
+  .profile-modal .modal-actions button {
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+  .profile-modal {
+    padding: 22px;
+  }
+}
